@@ -66,13 +66,16 @@ tested.
 
 ## How to install the skills
 
-1. Download the kit: green **Code → Download ZIP** button, or clone the
-   repository if you use Git.
-2. Install the eight folders inside `skills/`, including
-   `00-shared-rules`: every phase needs it.
-   - **Claude chat or app:** compress each folder into a .zip and upload
-     it as a skill in Claude's settings. Turn on code execution and file
-     creation.
+1. Download the kit:
+   - **Claude chat or app:** download the eight .zip files from the
+     [latest release](https://github.com/Larub87/marketing-second-brain/releases/latest).
+     One per skill, ready to upload.
+   - **Claude Code:** green **Code → Download ZIP** button, or clone the
+     repository if you use Git.
+2. Install all eight skills, including `00-shared-rules`: every phase
+   needs it.
+   - **Claude chat or app:** upload each .zip as a skill in Claude's
+     settings. Turn on code execution and file creation.
    - **Claude Code:** copy the folders into `.claude/skills/` inside your
      folder, or into `~/.claude/skills/` to have them in all your
      projects.
