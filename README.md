@@ -18,6 +18,8 @@ need to build this fast.
 | 5 · Positioning and messaging | `05_Positioning_and_Messaging.md` | What value do we give that others don't, to whom, and how do we say it? |
 | 6 · Sales pitch | `06_Sales_Pitch.md` | What do we say in the first sales meeting? |
 
+Plus two skills that don't build a document: `marketing-second-brain` guides you through the phases, and `00-shared-rules` holds the rules every phase follows.
+
 The team reviews three times: after phases 2, 4 and 6.
 
 ## Where your Marketing Second Brain lives
